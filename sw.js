@@ -1,4 +1,4 @@
-const C = 'aviceo-v06';
+const C = 'aviceo-v07';
 
 self.addEventListener('install', e => {
   e.waitUntil(
