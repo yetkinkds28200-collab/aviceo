@@ -1,0 +1,1 @@
+{"name": "Avic\u00e9o", "short_name": "Avic\u00e9o", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f5f5ee", "theme_color": "#285b43", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
